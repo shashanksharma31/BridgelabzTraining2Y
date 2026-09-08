@@ -1,0 +1,19 @@
+Algorithm CheckPrime(N)
+
+Input: Positive integer N > 1
+Output: "Prime" or "Not Prime"
+
+1. If N = 2 then
+       Print "Prime"
+       Stop
+
+2. For i ← 2 to √N do
+       If N MOD i = 0 then
+           Print "Not Prime"
+           Stop
+       End If
+   End For
+
+3. Print "Prime"
+
+End Algorithm

@@ -1,0 +1,42 @@
+There are 6 elements, with indices 0 through 5.
+
+Step	Search Range	Low	High	Mid	A[mid]	Decision
+1	{0, 2, 3, 4, 8, 61}	0	5	2	3	4 > 3, search right half
+2	{4, 8, 61}	3	5	4	8	4 < 8, search left half
+3	{4}	3	3	3	4	Target found
+
+The search space is therefore:
+
+6 elements → 3 elements → 1 element → found
+
+At every iteration, Binary Search eliminates approximately half of the remaining elements.
+
+2. Worst-case number of comparison steps
+Let the original array contain N elements.
+
+After each comparison, the search space is approximately halved:
+
+After 1 comparison: N / 2
+After 2 comparisons: N / 2^2
+After 3 comparisons: N / 2^3
+After k comparisons: N / 2^k
+In the worst case, we continue until only one element remains:
+
+   N/2^k<=1
+
+Therefore:
+  N<=2^k
+
+   
+
+Taking log base 2:
+     k>= log2N
+
+     
+
+So the maximum number of comparison steps is approximately:
+       
+    k = [log2N] +1 
+
+Final Time Complexity
+   O(logN)

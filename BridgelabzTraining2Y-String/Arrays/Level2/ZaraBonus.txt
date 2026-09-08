@@ -1,0 +1,72 @@
+import java.util.Scanner;
+
+public class ZaraBonus {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        double[][] employeeData = new double[10][2]; // salary, years
+        double[][] result = new double[10][2];       // bonus, new salary
+
+        double totalBonus = 0;
+        double totalOldSalary = 0;
+        double totalNewSalary = 0;
+
+        for (int i = 0; i < 10; i++) {
+            System.out.println("Employee " + (i + 1));
+
+            System.out.print("Enter salary: ");
+            double salary = sc.nextDouble();
+
+            System.out.print("Enter years of service: ");
+            double years = sc.nextDouble();
+
+            if (salary < 0 || years < 0) {
+                System.out.println("Invalid input. Enter positive values again.");
+                i--;
+                continue;
+            }
+
+            employeeData[i][0] = salary;
+            employeeData[i][1] = years;
+        }
+
+        for (int i = 0; i < 10; i++) {
+            double salary = employeeData[i][0];
+            double years = employeeData[i][1];
+
+            double bonus;
+
+            if (years > 5) {
+                bonus = salary * 0.05;
+            } else {
+                bonus = salary * 0.02;
+            }
+
+            double newSalary = salary + bonus;
+
+            result[i][0] = bonus;
+            result[i][1] = newSalary;
+
+            totalBonus += bonus;
+            totalOldSalary += salary;
+            totalNewSalary += newSalary;
+        }
+
+        System.out.println("\nEmployee Details");
+        System.out.println("Employee\tOld Salary\tBonus\t\tNew Salary");
+
+        for (int i = 0; i < 10; i++) {
+            System.out.printf("%d\t\t%.2f\t\t%.2f\t\t%.2f%n",
+                    i + 1,
+                    employeeData[i][0],
+                    result[i][0],
+                    result[i][1]);
+        }
+
+        System.out.printf("%nTotal Old Salary: %.2f%n", totalOldSalary);
+        System.out.printf("Total Bonus: %.2f%n", totalBonus);
+        System.out.printf("Total New Salary: %.2f%n", totalNewSalary);
+
+       
+    }
+}

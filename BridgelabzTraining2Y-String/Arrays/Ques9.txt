@@ -1,0 +1,11 @@
+Given sorted array:
+
+{0, 2, 3, 4, 8, 61}
+
+In Iterative Binary Search, we use a few variables such as low, high, and mid to find the middle element.
+
+We do not create any extra array or data structure. The number of variables stays the same even if the array size increases.
+
+Therefore, the auxiliary space complexity is:
+
+	O(1)

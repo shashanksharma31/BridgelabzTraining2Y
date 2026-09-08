@@ -1,0 +1,35 @@
+1. Best Case — O(1)
+Target value: 8
+
+The target 8 is the first element of the array.
+Linear Search finds it after only one comparison.
+The number of operations does not depend on the size of the array in this case.
+Therefore:
+
+Best Case Time Complexity = O(1)
+
+This is called constant time because only one element needs to be checked.
+
+2. Worst Case — O(n)
+Target value: 0
+
+The target 0 is the last element.
+Linear Search must check all 6 elements before finding it.
+For a general array containing n elements, the algorithm may need to examine all n elements.
+
+Therefore:
+
+Worst Case Time Complexity = O(n)
+
+The same complexity applies if the target is not present, such as 5, because every element must be checked before determining that the target does not exist.
+
+3. Average Case — O(n)
+If the target is located at a random position, Linear Search may need to check approximately half of the elements on average.
+
+For an array of n elements, the average number of comparisons is roughly:
+
+n/2
+
+Since constants are ignored in Big-O notation:
+
+Average Case Time Complexity = O(n)

@@ -1,0 +1,11 @@
+Given array:
+
+{8, 61, 2, 3, 4, 0}
+
+In iterative Linear Search, we check each element one by one. We only need a few variables, such as the index and the target value.
+
+We do not create any extra array or data structure. So, the extra memory used does not depend on the size of the array.
+
+Therefore, the auxiliary space complexity is:
+
+   O(1)

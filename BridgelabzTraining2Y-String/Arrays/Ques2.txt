@@ -1,0 +1,16 @@
+Algorithm ReverseNumber(N)
+
+Input: Integer N
+Output: N with its digits reversed
+
+1. reversed ← 0
+
+2. While N ≠ 0 do
+       digit ← N MOD 10
+       reversed ← (reversed × 10) + digit
+       N ← N DIV 10
+   End While
+
+3. Return reversed
+
+End Algorithm

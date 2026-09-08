@@ -1,0 +1,22 @@
+ChatGPT said:
+Merge Sort – Space Complexity
+Given array:
+
+{8, 61, 2, 3, 4, 0}
+
+1. Extra Memory:
+
+In Merge Sort, the array is divided into smaller parts and then merged together. During merging, we need some extra temporary space to store the elements.
+
+Therefore, the auxiliary space complexity is:
+
+  O(N)
+
+Reason: Extra memory is needed for storing elements during the merging process.
+
+2. Comparison:
+
+Merge Sort → O(N) extra space
+Insertion Sort → O(1) extra space
+Quick Sort → O(log N) extra space in the usual case
+So, Merge Sort uses more memory than Insertion Sort and Quick Sort.
